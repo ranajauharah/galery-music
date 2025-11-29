@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Galeri music mini</title>
+  <!-- <style>
+    /* ====== Gaya Umum ====== */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #121212;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* ====== Navbar ====== */
+    nav {
+      background-color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav h1 {
+      font-size: 1.5em;
+      color: #cf3256;
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul a{
+      cursor:pointer;
+      transition: color 0.3s;
+      color: #cf3256;
+    }
+
+    nav a:hover {
+      color: #f8f4f5;
+    }
+
+    /* ====== Konten Utama ====== */
+    main {
+      flex: 1;
+      padding: 30px;
+      overflow-y: auto;
+    }
+
+    .judul-section {
+      font-size: 1.3em;
+      margin-bottom: 15px;
+    }
+
+    .playlist {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .lagu {
+      background-color: #181818;
+      border-radius: 10px;
+      width: 180px;
+      padding: 15px;
+      text-align: center;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .lagu:hover {
+      background-color: #282828;
+      transform: scale(1.05);
+    }
+
+    .lagu img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .judul-lagu {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .artis {
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 7px 20px;
+      border: none;
+      border-radius: 30px;
+      background-color: #cf3256;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #cf3256;
+    }
+
+    
+
+    /* ====== Player Bawah ====== */
+    footer {
+      background-color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+      font-size: 0.9em;
+      border-top: 1px solid #333;
+    }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1b1b1b;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+header h1 {
+  text-align: center;
+  padding: 20px;
+}
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+}
+
+.card {
+  background: #292929;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  text-align: center;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+.card img {
+  width: 150px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+footer{
+    text-align: center;
+    background-color: #e08e8e;
+    padding: 20px;
+     font-size: 15px;
+}
+
+  </style> -->
+</head>
+<body>
+    <nav>
+       <h1>RAtify</h1>
+      <ul>
+       <a href="latihan3.html">Beranda</a>
+       <a href="./pembuat.html">Pembuat</a>
+      </ul>
+    </nav>
+
+
+  <main>
+    <div class="judul-section">🎵 Lagu Populer Hari Ini</div>
+    <div class="playlist">
+      <!-- Lagu 1 -->
+      <div class="lagu">
+        <img src="assets/download (2).jpeg" alt="Cover Lagu 1">
+        <div class="judul-lagu">Kangen</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song1" src="assets/audio/WhatsApp Audio 2025-10-27 at 09.46.57_2407c331.dat kangen.unknown"></audio>
+        <button onclick="playMusic('song1', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 2 -->
+      <div class="lagu">
+        <img src="assets/download (3).jpeg" alt="Cover Lagu 2">
+        <div class="judul-lagu">Malam rawan</div>
+        <div class="artis">Rizki febian</div>
+        <audio id="song2" src="assets/audio/Rizky Febian - Malam Rawan [Official Lyric Video].mp3"></audio>
+        <button onclick="playMusic('song2', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 3 -->
+      <div class="lagu">
+        <img src="assets/download (5).jpeg aku milikmu.jpeg" alt="Cover Lagu 3">
+        <div class="judul-lagu">Aku milikmu</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song3" src="assets/audio/WhatsApp Audio 2025-10-27 at 10.57.47_20cee3c5.mp3akumilik.mp3"></audio>
+        <button onclick="playMusic('song3', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 4 -->
+      <div class="lagu">
+        <img src="assets/images (2).jpeg" alt="Cover Lagu 4">
+        <div class="judul-lagu">Bimbang</div>
+        <div class="artis">melly goeslaw</div>
+        <audio id="song4" src="assets/audio/WhatsApp Audio 2025-10-27 at 11.18.45_c79a21dc.mp3bimbang.mp3"></audio>
+        <button onclick="playMusic('song4', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 5 -->
+      <div class="lagu">
+        <img src="assets/download (4).jpeg" alt="Cover Lagu 5">
+        <div class="judul-lagu">Pemuja rahasia</div>
+        <div class="artis">sheila on 7</div>
+        <audio id="song5" src="assets/audio/tiktokio.com_r7DSI03ohLJrKDD7jfYj.mp3"></audio>
+        <button onclick="playMusic('song5', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 6 -->
+      <div class="lagu">
+        <img src="assets/ab67616d0000b27394847679fe7b10e27d9803f5.jpeg" alt="Cover Lagu 6">
+        <div class="judul-lagu">Diakhir perang</div>
+        <div class="artis">Nadin amizah</div>
+        <audio id="song6" src="assets/audio/NADIN AMIZAH  DI AKHIR PERANG (LIRIK).mp3"></audio>
+        <button onclick="playMusic('song6', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 7 -->
+      <div class="lagu">
+        <img src="assets/download (5).jpeg film favorit.jpeg" alt="Cover Lagu 7">
+        <div class="judul-lagu">Film favorit</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song7" src="assets/audio/Sheila on 7 - Film Favorit [Official Lyric Video].mp3"></audio>
+        <button onclick="playMusic('song7', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 8 -->
+      <div class="lagu">
+        <img src="assets/ab67616d0000b273ffd52c142adf359d110eb856.jpeg" alt="Cover Lagu 8">
+        <div class="judul-lagu">Usik</div>
+        <div class="artis">Feby putri</div>
+        <audio id="song8" src="assets/audio/Feby Putri - Usik (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song8', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 9 -->
+      <div class="lagu">
+        <img src="assets/images (3).jpeg" alt="Cover Lagu 9">
+        <div class="judul-lagu">Sialan</div>
+        <div class="artis">Adrian khalif & Juicy luicy</div>
+        <audio id="song9" src="assets/audio/Adrian Khalif & Juicy Luicy - Sialan (Video Lirik).mp3"></audio>
+        <button onclick="playMusic('song9', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 10 -->
+      <div class="lagu">
+        <img src="assets/download (5).jpeg untungnya.jpeg" alt="Cover Lagu 10">
+        <div class="judul-lagu">Untungnya,hidup harus tetap berjalan</div>
+        <div class="artis">Bernadya</div>
+        <audio id="song10" src="assets/audio/Bernadya - Untungnya, Hidup Harus Tetap Berjalan  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song10', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 11 -->
+      <div class="lagu">
+        <img src="assets/images (4).jpeg hati.jpeg" alt="Cover Lagu 11">
+        <div class="judul-lagu">Risalah hati</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song11" src="assets/audio/Dewa - Risalah Hati - LIRIK LAGU.mp3"></audio>
+        <button onclick="playMusic('song11', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 12 -->
+      <div class="lagu">
+        <img src="assets/download (5).jpeg so asu.jpeg" alt="Cover Lagu 12">
+        <div class="judul-lagu">So asu</div>
+        <div class="artis">Naykilla</div>
+        <audio id="song12" src="assets/audio/SO ASU.mp3"></audio>
+        <button onclick="playMusic('song12', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 13 -->
+      <div class="lagu">
+        <img src="assets/lama lama cover.jpeg" alt="Cover Lagu 13">
+        <div class="judul-lagu">Lama-lama</div>
+        <div class="artis">Bernadya</div>
+        <audio id="song13" src="assets/audio/Bernadya - Lama-Lama (Official Video).mp3"></audio>
+        <button onclick="playMusic('song13', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 14 -->
+      <div class="lagu">
+        <img src="assets/pupus.jpeg" alt="Cover Lagu 14">
+        <div class="judul-lagu">Pupus</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song14" src="assets/audio/Dewa - Pupus  Official Music Video.mp3"></audio>
+        <button onclick="playMusic('song14', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 15 -->
+      <div class="lagu">
+        <img src="assets/taruh.jpeg" alt="Cover Lagu 15">
+        <div class="judul-lagu">Taruh</div>
+        <div class="artis">Nadin amizah</div>
+        <audio id="song15" src="assets/audio/Taruh - Nadin Amizah  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song15', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 16 -->
+      <div class="lagu">
+        <img src="assets/dan.jpeg" alt="Cover Lagu 16">
+        <div class="judul-lagu">Dan</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song16" src="assets/audio/Sheila On 7 - Dan (Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song16', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 17 -->
+      <div class="lagu">
+        <img src="assets/satubulan.jpeg" alt="Cover Lagu 17">
+        <div class="judul-lagu">Satu bulan</div>
+        <div class="artis">Bernadya</div>
+        <audio id="song17" src="assets/audio/Bernadya - Satu Bulan (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song17', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 18 -->
+      <div class="lagu">
+        <img src="assets/download (5).jpegroman.jpeg" alt="Cover Lagu 18">
+        <div class="judul-lagu">Roman picisan</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song18" src="assets/audio/DEWA - Roman Picisan (Lirik).mp3"></audio>
+        <button onclick="playMusic('song18', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 19 -->
+      <div class="lagu">
+        <img src="assets/ituaku.jpeg" alt="Cover Lagu 19">
+        <div class="judul-lagu">Itu aku</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song19" src="assets/audio/Sheila On 7 - Itu Aku.mp3"></audio>
+        <button onclick="playMusic('song19', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 20 -->
+      <div class="lagu">
+        <img src="assets/taruh.jpeg" alt="Cover Lagu 20">
+        <div class="judul-lagu">Bertaut</div>
+        <div class="artis">Nadin amizah</div>
+        <audio id="song20" src="assets/audio/Bertaut - Nadin Amizah  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song20', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 21-->
+      <div class="lagu">
+        <img src="assets/lantas.jpeg" alt="Cover Lagu 21">
+        <div class="judul-lagu">Lantas</div>
+        <div class="artis">Juicy luicy</div>
+        <audio id="song21" src="assets/audio/Juicy Luicy - Lantas (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song21', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 22 -->
+      <div class="lagu">
+        <img src="assets/katamereka.jpeg" alt="Cover Lagu 22">
+        <div class="judul-lagu">Kata mereka ini berlebihan</div>
+        <div class="artis">Bernadya</div>
+        <audio id="song22" src="assets/audio/Bernadya - Kata Mereka Ini Berlebihan  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song22', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 23 -->
+      <div class="lagu">
+        <img src="assets/pangerancinta.jpeg" alt="Cover Lagu 23">
+        <div class="judul-lagu">Pangeran cinta</div>
+        <div class="artis">Dewa 19</div>
+        <audio id="song23" src="assets/audio/Dewa 19 - Pangeran Cinta I Lirik Lagu Indo.mp3"></audio>
+        <button onclick="playMusic('song23', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 24-->
+      <div class="lagu">
+        <img src="assets/bilakautakdismpngku.jpeg" alt="Cover Lagu 24">
+        <div class="judul-lagu">Bila kau tak disampingku</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song24" src="assets/audio/Sheila on 7 - Bila Kau Tak Disampingku (Official Lyric Visualizer) [DbVrS-1UQNU].mp3"></audio>
+        <button onclick="playMusic('song24', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 25 -->
+      <div class="lagu">
+        <img src="assets/monolog.jpeg" alt="Cover Lagu 25">
+        <div class="judul-lagu">Monolog</div>
+        <div class="artis">Pamungkas</div>
+        <audio id="song25" src="assets/audio/Monolog - Pamungkas (Official Music Video Lyric).mp3"></audio>
+        <button onclick="playMusic('song25', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 26 -->
+      <div class="lagu">
+        <img src="assets/lampu kuning.jpeg" alt="Cover Lagu 26">
+        <div class="judul-lagu">Lampu kuning</div>
+        <div class="artis">Juicy luicy</div>
+        <audio id="song26" src="assets/audio/Juicy Luicy - Lampu Kuning (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song26', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 27 -->
+      <div class="lagu">
+        <img src="assets/akhir tak bahagia.jpeg" alt="Cover Lagu 27">
+        <div class="judul-lagu">Akhir tak bahagia</div>
+        <div class="artis">Misellia</div>
+        <audio id="song27" src="assets/audio/Akhir Tak Bahagia - Misellia (Official Music Video).mp3"></audio>
+        <button onclick="playMusic('song27', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 28-->
+      <div class="lagu">
+        <img src="assets/hatihati dijalan.jpeg" alt="Cover Lagu 28">
+        <div class="judul-lagu">Hati-hati dijalan</div>
+        <div class="artis">Tulus</div>
+        <audio id="song28" src="assets/audio/TULUS - Hati-Hati di Jalan (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song28', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 29 -->
+      <div class="lagu">
+        <img src="assets/sewindu.jpeg" alt="Cover Lagu 29">
+        <div class="judul-lagu">Sewindu</div>
+        <div class="artis">Tulus</div>
+        <audio id="song29" src="assets/audio/Tulus - Sewindu  Lirik Lagu Indonesia.mp3"></audio>
+        <button onclick="playMusic('song29', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 30 -->
+      <div class="lagu">
+        <img src="assets/kebutuhan hati.jpeg" alt="Cover Lagu 30">
+        <div class="judul-lagu">Kebutuhan hati</div>
+        <div class="artis">Kaleb.J</div>
+        <audio id="song30" src="assets/audio/Kaleb J - Kebutuhan Hati (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song30', this)">▶ Mainkan</button>
+      </div>
+
+        <!-- Lagu 31 -->
+      <div class="lagu">
+        <img src="assets/rahasiaelement.jpeg" alt="Cover Lagu 31">
+        <div class="judul-lagu">Rahasia hati</div>
+        <div class="artis">Element</div>
+        <audio id="song31" src="assets/audio/Element - Rahasia Hati  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song31', this)">▶ Mainkan</button>
+      </div>
+
+        <!-- Lagu 32 -->
+      <div class="lagu">
+        <img src="assets/taruh.jpeg" alt="Cover Lagu 32">
+        <div class="judul-lagu">Mendarah</div>
+        <div class="artis">Nadin amizah</div>
+        <audio id="song32" src="assets/audio/Mendarah - Nadin Amizah  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song32', this)">▶ Mainkan</button>
+      </div>
+
+        <!-- Lagu 33 -->
+      <div class="lagu">
+        <img src="assets/bunga maaf.jpeg" alt="Cover Lagu 33">
+        <div class="judul-lagu">Bunga maaf</div>
+        <div class="artis">The lantis</div>
+        <audio id="song33" src="assets/audio/Bunga Maaf - The Lantis  Lirik Lagu.mp3"></audio>
+        <button onclick="playMusic('song33', this)">▶ Mainkan</button>
+      </div>
+
+        <!-- Lagu 34 -->
+      <div class="lagu">
+        <img src="assets/dan.jpeg" alt="Cover Lagu 34">
+        <div class="judul-lagu">Anugerah terindah yang pernah ku miliki</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song34" src="assets/audio/Sheila On 7 - Anugerah Terindah Yang Pernah Kumiliki (Official Audio).mp3"></audio>
+        <button onclick="playMusic('song34', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 35 -->
+      <div class="lagu">
+        <img src="assets/123456.jpeg" alt="Cover Lagu 35">
+        <div class="judul-lagu">123456 NEW</div>
+        <div class="artis">Budi deremi</div>
+        <audio id="song35" src="assets/audio/Budi Doremi - 123456 (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song35', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 36 -->
+      <div class="lagu">
+        <img src="assets/hinnga rizki.jpeg" alt="Cover Lagu 36">
+        <div class="judul-lagu">Hingga tua bersama</div>
+        <div class="artis">Rizki Febian</div>
+        <audio id="song36" src="assets/audio/Rizky Febian - Hingga Tua Bersama [Official Music Video].mp3"></audio>
+        <button onclick="playMusic('song36', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 37 -->
+      <div class="lagu">
+        <img src="assets/sorai nadin.jpeg" alt="Cover Lagu 37">
+        <div class="judul-lagu">Sorai</div>
+        <div class="artis">Nadin hamizah</div>
+        <audio id="song37" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song37', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 38 -->
+      <div class="lagu">
+        <img src="assets/Hari bersamanya.jpeg" alt="Cover Lagu 38">
+        <div class="judul-lagu">Hari bersamanya</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song38" src="assets/audio/Sheila on 7 - Hari Bersamanya (Official Lyric Video).mp3"></audio>
+        <button onclick="playMusic('song38', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 38 -->
+      <div class="lagu">
+        <img src="assets/kekal.jpeg" alt="Cover Lagu 38">
+        <div class="judul-lagu">Kekal</div>
+        <div class="artis">Nadin hamizah</div>
+        <audio id="song38" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song38', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 39 -->
+      <div class="lagu">
+        <img src="assets/everything u are.jpeg" alt="Cover Lagu 39">
+        <div class="judul-lagu">Everything u are</div>
+        <div class="artis">Hindia</div>
+        <audio id="song39" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song39', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 40 -->
+      <div class="lagu">
+        <img src="assets/mangu.jpeg" alt="Cover Lagu 40">
+        <div class="judul-lagu">Mangu</div>
+        <div class="artis">Fourtwnty</div>
+        <audio id="song40" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song40', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 41 -->
+      <div class="lagu">
+        <img src="assets/cincin.jpeg" alt="Cover Lagu 41">
+        <div class="judul-lagu">Cincin</div>
+        <div class="artis">Nadin hamizah</div>
+        <audio id="song41" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song41', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 42 -->
+      <div class="lagu">
+        <img src="assets/bergema.jpeg" alt="Cover Lagu 42">
+        <div class="judul-lagu">Bergema sampai selamanya</div>
+        <div class="artis">Nadhif basmalah</div>
+        <audio id="song42" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song42', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 43 -->
+      <div class="lagu">
+        <img src="assets/tarot.jpeg" alt="Cover Lagu 43">
+        <div class="judul-lagu">Tarot</div>
+        <div class="artis">Feast</div>
+        <audio id="song43" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song43', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 44 -->
+      <div class="lagu">
+        <img src="assets/tarot.jpeg" alt="Cover Lagu 44">
+        <div class="judul-lagu">O,tuan</div>
+        <div class="artis">Feast</div>
+        <audio id="song44" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song44', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 45 -->
+      <div class="lagu">
+        <img src="assets/penjaga tiktok.png" alt="Cover Lagu 45">
+        <div class="judul-lagu">Penjaga hati</div>
+        <div class="artis">Nadhif basmalah</div>
+        <audio id="song45" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song45', this)">▶ Mainkan</button>
+      </div>
+
+      <!-- Lagu 46 -->
+      <div class="lagu">
+        <img src="assets/kitakesana.jpeg" alt="Cover Lagu 46">
+        <div class="judul-lagu">Kita kesana</div>
+        <div class="artis">Hindia</div>
+        <audio id="song46" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song46', this)">▶ Mainkan</button>
+      </div>
+
+       <!-- Lagu 47 -->
+      <div class="lagu">
+        <img src="assets/dan.jpeg" alt="Cover Lagu 47">
+        <div class="judul-lagu">Kita</div>
+        <div class="artis">Sheila on 7</div>
+        <audio id="song47" src="assets/audio/Sorai - Nadin Amizah (Lirik).mp3"></audio>
+        <button onclick="playMusic('song47', this)">▶ Mainkan</button>
+      </div>
+       <!-- Lagu 48 -->
+      <div class="lagu">
+        <img src="assets/nina.jpeg" alt="Cover Lagu 48">
+        <div class="judul-lagu">Nina</div>
+        <div class="artis">Feast</div>
+        <audio id="song48" src="assets/audio/Feast - Nina (Lirik).mp3"></audio>
+        <button onclick="playMusic('song48', this)">▶ Mainkan</button>
+      </div>
+       <!-- Lagu 49 -->
+      <div class="lagu">
+        <img src="assets/rumah ke.jpeg" alt="Cover Lagu 49">
+        <div class="judul-lagu">Rumah ke rumah</div>
+        <div class="artis">Hindia</div>
+        <audio id="song49" src="assets/audio/Rumah Ke Rumah - Hindia (Lirik).mp3"></audio>
+        <button onclick="playMusic('song49', this)">▶ Mainkan</button>
+      </div>
+    </div>
+  </main>
+
+
+<!-- <footer>
+  <p>Website ini dibuat sebagai proyek tugas dan latihan membuat website galeri musik sederhana.</p>
+</footer> -->
+
+  <section class="creator">
+    <!-- <h2>Creator</h2> -->
+    <div class="section"id="Beranda">
+    <div class="anggi">
+      <!-- <img src="assets/ftoanggi.jpg" alt=""> -->
+      <!-- <h3>Anggita aulia</h3> -->
+    </div>
+
+    <div class="rana ">
+      <img src="" alt="">
+      <!-- <h3>Rana jauharah salsabil</h3> -->
+    </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; Galeri Mini by RAtify 🎧
+  </footer>
+
+  <script>
+    let currentSong = null;
+    let currentButton = null;
+
+    function playMusic(id, button) {
+      const audio = document.getElementById(id);
+
+      // Hentikan lagu lain
+      if (currentSong && currentSong !== audio) {
+        currentSong.pause();
+        currentSong.currentTime = 0;
+        if (currentButton) currentButton.textContent = "▶ Mainkan";
+      }
+
+      // Ganti tombol dan status
+      if (audio.paused) {
+        audio.play();
+        button.textContent = "⏸ Jeda";
+        currentSong = audio;
+        currentButton = button;
+      } else {
+        audio.pause();
+        button.textContent = "▶ Mainkan";
+        currentSong = null;
+      }
+    }
+  </script>
+</body>
+</html>

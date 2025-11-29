@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Galeri music mini</title>
+  </head>
+  <body>
+    <nav>
+      <h1>RAtify</h1>
+      <ul>
+        <a href="latihan3.html">Beranda</a>
+        <a href="./pembuat.html">Pembuat</a>
+      </ul>
+    </nav>
+    <header>
+      <h1>Meet the Creators</h1>
+    </header>
+
+    <section class="about-container">
+      <div class="card">
+        <img src="assets/ftoanggi.jpg" alt="Foto A" />
+        <h2>Anggita aulia</h2>
+        <p>
+          Musik itu vibes—bisa bikin mood naik, tenang, bahkan jadi pelarian pas
+          dunia lagi ribut.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="assets/nari2.jpg" alt="Foto B" />
+        <h2>Rana jauharah salsabil</h2>
+        <p>
+          Kenapa musik? karena setiap lagu punya cerita, dan kadang ceritanya
+          lebih ngerti kami daripada manusia.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Website ini dibuat sebagai proyek tugas dan latihan membuat website
+        galeri musik sederhana.
+      </p>
+    </footer>
+
+    <section class="creator">
+      <!-- <h2>Creator</h2> -->
+      <div class="section" id="Beranda">
+        <div class="anggi">
+          <!-- <img src="assets/ftoanggi.jpg" alt=""> -->
+          <!-- <h3>Anggita aulia</h3> -->
+        </div>
+
+        <div class="rana">
+          <img src="" alt="" />
+          <!-- <h3>Rana jauharah salsabil</h3> -->
+        </div>
+      </div>
+    </section>
+
+    <footer>&copy; Galeri Mini by RAtify 🎧</footer>
+
+    <script>
+      let currentSong = null;
+      let currentButton = null;
+
+      function playMusic(id, button) {
+        const audio = document.getElementById(id);
+
+        // Hentikan lagu lain
+        if (currentSong && currentSong !== audio) {
+          currentSong.pause();
+          currentSong.currentTime = 0;
+          if (currentButton) currentButton.textContent = "▶ Mainkan";
+        }
+
+        // Ganti tombol dan status
+        if (audio.paused) {
+          audio.play();
+          button.textContent = "⏸ Jeda";
+          currentSong = audio;
+          currentButton = button;
+        } else {
+          audio.pause();
+          button.textContent = "▶ Mainkan";
+          currentSong = null;
+        }
+      }
+    </script>
+  </body>
+</html>
